@@ -313,5 +313,8 @@ PRODUCT_PROPERTY_OVERRIDES += \
     persist.log.tag.thermal_repeater=$(VENDOR_LOG_LEVEL) \
     persist.log.tag.wpfa_iptable_android=$(VENDOR_LOG_LEVEL)
 
+PRODUCT_PROPERTY_OVERRIDES += \
+    persist.log.tag.VibratorInfo=$(VENDOR_LOG_LEVEL)
+
 PRODUCT_VENDOR_PROPERTIES += \
     persist.log.tag=$(WIDE_LOG_LEVEL)
